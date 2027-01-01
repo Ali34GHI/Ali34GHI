@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg"
      xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="100%" viewBox="0 0 1000 765"
+     width="100%" viewBox="0 0 1000 794"
      role="img" aria-labelledby="title description">
   <title id="title">ANALYSE GITHUB — Ali34GHI</title>
   <desc id="description">Vue d&#x27;ensemble du profil public</desc>
@@ -45,7 +45,7 @@
     a { text-decoration: none; }
   </style>
 
-  <rect width="1000" height="765" rx="16"
+  <rect width="1000" height="794" rx="16"
         fill="#0d1117"/>
 
   <text x="32" y="43" class="title">ANALYSE GITHUB</text>
@@ -53,75 +53,78 @@
     @Ali34GHI · Vue d&#x27;ensemble du profil public
   </text>
 
-
+  
     <g>
       <rect x="32" y="104" width="296" height="104" rx="12"
             fill="#161b22" stroke="#30363d"/>
       <text x="52" y="136" class="metric-label">DÉPÔTS PUBLICS</text>
       <text x="52" y="180" class="metric-value">1</text>
     </g>
-
+    
     <g>
       <rect x="352" y="104" width="296" height="104" rx="12"
             fill="#161b22" stroke="#30363d"/>
       <text x="372" y="136" class="metric-label">DÉPÔTS ORIGINAUX</text>
       <text x="372" y="180" class="metric-value">1</text>
     </g>
-
+    
     <g>
       <rect x="672" y="104" width="296" height="104" rx="12"
             fill="#161b22" stroke="#30363d"/>
       <text x="692" y="136" class="metric-label">ABONNÉS</text>
       <text x="692" y="180" class="metric-value">0</text>
     </g>
-
+    
     <g>
       <rect x="192" y="224" width="296" height="104" rx="12"
             fill="#161b22" stroke="#30363d"/>
       <text x="212" y="256" class="metric-label">ÉTOILES</text>
       <text x="212" y="300" class="metric-value">0</text>
     </g>
-
+    
     <g>
       <rect x="512" y="224" width="296" height="104" rx="12"
             fill="#161b22" stroke="#30363d"/>
       <text x="532" y="256" class="metric-label">FORKS</text>
       <text x="532" y="300" class="metric-value">0</text>
     </g>
-
+    
 
   <text x="32" y="370" class="section-title">RÉPARTITION DES LANGAGES</text>
-<text x="32" y="410" class="muted">Aucune donnée de langage disponible</text>
-<text x="32" y="438" class="small">Calculée à partir des octets de code des dépôts publics originaux</text>
+<rect x="32" y="394" width="936" height="13" rx="6" fill="#30363d"/>
+<rect x="32.00" y="394" width="936.00" height="13" fill="#58a6ff"/>
+<circle cx="38" cy="431" r="5" fill="#58a6ff"/>
+<text x="52" y="436" class="legend">Python · 100.0%</text>
+<text x="32" y="473" class="small">Calculée à partir des octets de code des dépôts publics originaux</text>
 
-  <text x="32" y="480" class="section-title">DÉPÔTS À DÉCOUVRIR</text>
+  <text x="32" y="509" class="section-title">DÉPÔTS À DÉCOUVRIR</text>
 
         <g>
-          <rect x="32" y="498" width="456" height="102" rx="10"
+          <rect x="32" y="527" width="456" height="102" rx="10"
                 fill="#161b22" stroke="#30363d"/>
-          <text x="48" y="525" class="repo-name">
+          <text x="48" y="554" class="repo-name">
             Ali34GHI
           </text>
-          <text x="48" y="548" class="repo-description">
+          <text x="48" y="577" class="repo-description">
             Professional portfolio of Ali Doumbia | Energy Engineering, Research, Green Hydrogen and Technology
           </text>
-          <text x="48" y="575" class="repo-meta">
-            ★ 0   ⑂ 0   —
+          <text x="48" y="604" class="repo-meta">
+            ★ 0   ⑂ 0   Python
           </text>
           <a href="https://github.com/Ali34GHI/Ali34GHI" target="_blank">
-          <text x="472" y="525" text-anchor="end"
+          <text x="472" y="554" text-anchor="end"
                 class="repo-link">VOIR LE DÉPÔT</text>
           </a>
         </g>
+        
 
-
-  <line x1="32" y1="716" x2="968" y2="716"
+  <line x1="32" y1="745" x2="968" y2="745"
         stroke="#30363d"/>
 
-  <text x="32" y="740" class="small">
+  <text x="32" y="769" class="small">
     Données issues de l&#x27;API publique GitHub
   </text>
-  <text x="968" y="740" text-anchor="end" class="small">
-    Dernière génération: 2027-01-01 01:25 UTC
+  <text x="968" y="769" text-anchor="end" class="small">
+    Dernière génération: 2027-01-01 01:30 UTC
   </text>
 </svg>
