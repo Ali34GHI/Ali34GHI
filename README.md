@@ -3,8 +3,6 @@
 
 <img src="assets/banner.svg" width="100%" alt="Ali Doumbia - Energy Systems, Engineering and Research"/>
 
-# ALI DOUMBIA
-
 **Bridging energy systems analysis, engineering and technology to support sustainable energy transitions.**
 
 <img src="https://img.shields.io/badge/Founder-Jigui_Energy_Services-0B6E4F?style=flat-square" alt="Founder, Jigui Energy Services"/>
@@ -47,6 +45,13 @@ With a particular interest in West Africa and the Sahel, I am interested in prac
 | Energy access and sustainability | Techno-economic and socio-economic assessment |
 
 </details>
+
+## 🏆 Award-Winning Project
+
+**Community-Based Composting and Green Energy for Climate Resilience**<br/>
+**Innovation Prize**, AUF-Mali Hackathon on Climate Change (October to December 2024)
+
+A system to convert agricultural and organic waste into compost and biogas, with a biodigester designed for local community needs. The multidisciplinary work covered technical, economic and environmental dimensions.
 
 ## Featured Projects
 
@@ -91,14 +96,29 @@ With a particular interest in West Africa and the Sahel, I am interested in prac
 
 [Explore research interests and themes →](docs/research.md)
 
-## Experience & Recognition
+## Experience
 
-| When | Milestone |
+| When | Role |
 |:---|:---|
-| **Current** | 🎓 **WASCAL Master's in Energy and Green Hydrogen**: Systems Analysis for Green Hydrogen Technology |
-| **Since 2024** | ⚡ **Founder and Managing Director, Jigui Energy Services**: solar energy solutions · clean cooking · hybrid and off-grid systems · technical services, troubleshooting and maintenance |
-| **2024** | <img src="https://img.shields.io/badge/🏆_AUF_Climate_Hackathon_2024-Prix_de_l'innovation-B8860B?style=flat-square" alt="AUF Climate Hackathon 2024: Prix de l'innovation"/> |
-| **Background** | Physics, with previous training in electronics and electrical systems |
+| **2024 to present** | ⚡ **Founder and Director, Jigui Energy Services**, Bamako<br/>Study, sizing and installation of solar PV systems for homes and SMEs · clean cooking · hybrid and off-grid systems · troubleshooting and maintenance |
+| **Jan 2024 to Jul 2025** | 🔬 **Research Assistant, LOSSA** (Laboratory of Optics and Spectroscopy in Atmospheric Science), Bamako<br/>Contribution to analysis reports and support to researchers' projects |
+| **Jul 2022 to Jan 2023** | 🔧 **Intern, APTIS Sarl**, Electrotechnical & Security Department, Bamako<br/>Building electricity, computer networks, fire safety and security systems |
+
+## Education & Selected Training
+
+| When | Qualification or training |
+|:---|:---|
+| **In progress** | 🎓 **Research Master in Systems Analysis for Green Hydrogen Technology**, WASCAL, Abdou Moumouni University of Niamey |
+| **2022** | 🎓 **Bachelor's in Electronics and Electrical Systems**, FST Bamako |
+| **2025–2026** | Energy modelling (OSeMOSYS, FlexTool, MicroGridsPy, MUIO), Climate Compatible Growth |
+| **2026** | Python, R, GIS & Remote Sensing and Agent-Based Modelling, Pro-RUWA 2.0 (DAAD) |
+| **2026** | Probability for AI, Stanford online course (non-credit) |
+| **2024** | Winter school on energy transition pathways for cooking in West Africa, TH Köln and partners |
+| **2023** | Certified photovoltaic energy training, FST Bamako with GIZ |
+
+**Also:** *Sensors and AI for Water Resource Monitoring in Mali*, a concept developed at the AUF-Mali World Water Day Hackathon (March 2025).
+
+**Languages:** French · Bambara · Zarma · English
 
 [Professional background and achievements →](docs/achievements.md)
 
@@ -109,6 +129,8 @@ With a particular interest in West Africa and the Sahel, I am interested in prac
 <img src="https://img.shields.io/badge/MicroGridsPy-30363D?style=flat-square" alt="MicroGridsPy"/>
 <img src="https://img.shields.io/badge/MAED-30363D?style=flat-square" alt="MAED"/>
 <img src="https://img.shields.io/badge/QSEM-30363D?style=flat-square" alt="QSEM"/>
+<img src="https://img.shields.io/badge/MUIO-30363D?style=flat-square" alt="MUIO"/>
+<img src="https://img.shields.io/badge/clicSAND-30363D?style=flat-square" alt="clicSAND"/>
 
 **System Dynamics & Simulation**<br/>
 <img src="https://img.shields.io/badge/Vensim-30363D?style=flat-square" alt="Vensim"/>
@@ -122,9 +144,12 @@ With a particular interest in West Africa and the Sahel, I am interested in prac
 </picture>
 <br/>
 <img src="https://img.shields.io/badge/Jupyter_Notebook-30363D?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/>
+<img src="https://img.shields.io/badge/IBM_SPSS_Statistics-30363D?style=flat-square" alt="IBM SPSS Statistics"/>
+<img src="https://img.shields.io/badge/KoBo-30363D?style=flat-square" alt="KoBo"/>
 
 **GIS & Spatial Analysis**<br/>
-<img src="https://img.shields.io/badge/QGIS-30363D?style=flat-square&logo=qgis&logoColor=white" alt="QGIS"/>
+<img src="https://img.shields.io/badge/QGIS-Advanced-30363D?style=flat-square&logo=qgis&logoColor=white" alt="QGIS: advanced"/>
+<img src="https://img.shields.io/badge/Google_Earth-30363D?style=flat-square&logo=googleearth&logoColor=white" alt="Google Earth"/>
 <img src="https://img.shields.io/badge/GDAL-30363D?style=flat-square" alt="GDAL"/>
 <img src="https://img.shields.io/badge/MaxEnt-30363D?style=flat-square" alt="MaxEnt"/>
 <img src="https://img.shields.io/badge/SVM-30363D?style=flat-square" alt="Support Vector Machines"/>
@@ -193,19 +218,26 @@ Avec un intérêt particulier pour l'Afrique de l'Ouest et le Sahel, je m'intér
 
 ## Compétences techniques
 
-**Programmation et analyse des données :** `Python` · `R` · `Jupyter Notebook`
+**Programmation et analyse des données :** `Python` · `R` · `Jupyter Notebook` · `IBM SPSS Statistics` · `KoBo`
 
-**Modélisation des systèmes énergétiques :** `OSeMOSYS` · `MicroGridsPy` · `MAED` · `QSEM`
+**Modélisation des systèmes énergétiques :** `OSeMOSYS` · `MicroGridsPy` · `MAED` · `QSEM` · `MUIO` · `clicSAND`
 
 **Dynamique des systèmes et simulation :** `Vensim` · `AnyLogic` · `NetLogo`
 
-**SIG et analyse spatiale :** `QGIS` · `GDAL` · `MaxEnt` · `Machines à vecteurs de support (SVM)`
+**SIG et analyse spatiale :** `QGIS (avancé)` · `Google Earth` · `GDAL` · `MaxEnt` · `Machines à vecteurs de support (SVM)`
 
 **Environnement de développement et outils :** `Linux` · `Git` · `GitHub` · `Visual Studio Code` · `Bash`
 
 *Les technologies présentées correspondent à différents niveaux d'expérience pratique, d'étude et d'exploration. Leur présence ne signifie pas une maîtrise équivalente de chacun de ces outils.*
 
 [Consulter les compétences techniques et les outils →](docs/french/competences.md)
+
+## 🏆 Projet primé
+
+**Compostage communautaire et énergie verte pour la résilience climatique**<br/>
+**Prix de l'innovation**, Hackathon sur le changement climatique de l'AUF-Mali (octobre à décembre 2024)
+
+Un système de transformation des déchets agricoles et organiques en compost et en biogaz, avec un biodigesteur adapté aux besoins des communautés locales. Ce travail pluridisciplinaire couvrait les dimensions technique, économique et environnementale.
 
 ## Projets sélectionnés
 
@@ -251,30 +283,25 @@ Travaux pratiques d'analyse géospatiale et d'apprentissage automatique pour l'�
 
 [Consulter les axes et thèmes de recherche →](docs/french/recherche.md)
 
-## Expérience professionnelle et distinctions
+## Expérience professionnelle
 
-### Jigui Energy Services
+- **Depuis 2024 : Fondateur et Directeur, Jigui Energy Services**, Bamako. Étude, dimensionnement et installation de systèmes solaires photovoltaïques pour les ménages et les PME ; cuisson propre ; systèmes hybrides et hors réseau ; diagnostic et maintenance.
+- **Janvier 2024 à juillet 2025 : Assistant de recherche, LOSSA** (Laboratoire d'optique et de spectroscopie en sciences de l'atmosphère), Bamako. Contribution aux rapports d'analyse et appui aux projets des chercheurs.
+- **Juillet 2022 à janvier 2023 : Stagiaire, APTIS Sarl**, département Électrotechnique et Sécurité, Bamako. Électricité du bâtiment, réseaux informatiques, sécurité incendie et systèmes de sûreté.
 
-**Fondateur et Directeur général | Depuis 2024**
+## Formation
 
-Jigui Energy Services se concentre sur les services énergétiques et les solutions techniques, notamment :
+- **En cours :** Master de recherche en Analyse des systèmes pour les technologies de l'hydrogène vert, WASCAL, Université Abdou Moumouni de Niamey
+- **2022 :** Licence en Électronique et Systèmes Électriques, FST Bamako
+- **2025–2026 :** Modélisation énergétique (OSeMOSYS, FlexTool, MicroGridsPy, MUIO), Climate Compatible Growth
+- **2026 :** Python, R, SIG et télédétection, modélisation à base d'agents, Pro-RUWA 2.0 (DAAD)
+- **2026 :** Probability for AI, cours en ligne de Stanford (sans crédits)
+- **2024 :** École d'hiver sur la transition énergétique de la cuisson en Afrique de l'Ouest, TH Köln et partenaires
+- **2023 :** Formation certifiante en énergie photovoltaïque, FST Bamako avec la GIZ
 
-- Solutions d'énergie solaire.
-- Cuisson propre.
-- Systèmes énergétiques hybrides et hors réseau.
-- Services techniques, diagnostic et maintenance des systèmes énergétiques.
+**Également :** *Capteurs et IA pour le suivi des ressources en eau au Mali*, concept développé au Hackathon de l'AUF-Mali pour la Journée mondiale de l'eau (mars 2025).
 
-### Formation
-
-**Master WASCAL en Énergie et Hydrogène Vert**
-
-Spécialisation : **Analyse des systèmes pour les technologies de l'hydrogène vert**.
-
-Formation universitaire en physique, avec un parcours antérieur en électronique et systèmes électriques.
-
-### Distinction
-
-**AUF Climate Hackathon 2024 — Prix de l'innovation.**
+**Langues :** français · bambara · zarma · anglais
 
 [Parcours académique, professionnel et distinctions →](docs/achievements.fr.md)
 
