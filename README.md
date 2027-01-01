@@ -156,9 +156,7 @@ I welcome opportunities for research collaboration, engineering projects and pro
 
 <a href="https://www.linkedin.com/in/ali-doumbia-787073271/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/></a>
 <a href="https://github.com/Ali34GHI"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"/></a>
-<!-- EMAIL: replace YOUR_EMAIL, then delete this comment's opening and closing markers
-<a href="mailto:YOUR_EMAIL"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email"/></a>
--->
+<a href="mailto:alidoumbia34@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email"/></a>
 <!-- WEBSITE: replace YOUR_SITE_URL, then delete this comment's opening and closing markers
 <a href="YOUR_SITE_URL"><img src="https://img.shields.io/badge/Website-30363D?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="Website"/></a>
 -->
