@@ -75,6 +75,18 @@ With a particular interest in West Africa and the Sahel, I am interested in prac
 
 [Explore technical expertise and tools →](docs/expertise.md)
 
+## GitHub Analytics Dashboard
+
+An automatically generated overview of public GitHub profile metrics, programming-language statistics when available, and repository highlights.
+
+<div align="center">
+
+<img src="assets/dashboard-en.svg" alt="GitHub Analytics Dashboard" width="100%"/>
+
+</div>
+
+[Explore the GitHub profile →](https://github.com/Ali34GHI)
+
 ## Featured Projects
 
 <table>
@@ -240,6 +252,18 @@ Avec un intérêt particulier pour l'Afrique de l'Ouest et le Sahel, je m'intér
 *Les technologies présentées correspondent à différents niveaux d'expérience pratique, d'étude et d'exploration. Leur présence ne signifie pas une maîtrise équivalente de chacun de ces outils.*
 
 [Consulter les compétences techniques et les outils →](docs/french/competences.md)
+
+## Tableau de bord analytique GitHub
+
+Une vue d'ensemble générée automatiquement des statistiques du profil GitHub public, de la répartition des langages de programmation lorsque les données sont disponibles et des dépôts sélectionnés.
+
+<div align="center">
+
+<img src="assets/dashboard-fr.svg" alt="Tableau de bord analytique GitHub" width="100%"/>
+
+</div>
+
+[Consulter le profil GitHub →](https://github.com/Ali34GHI)
 
 ## Projets sélectionnés
 

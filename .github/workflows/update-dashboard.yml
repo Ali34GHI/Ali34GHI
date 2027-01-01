@@ -1,0 +1,66 @@
+name: Update GitHub Analytics Dashboard
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "dashboard/**"
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/update-dashboard.yml"
+
+  schedule:
+    - cron: "17 3 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-analytics-dashboard
+  cancel-in-progress: false
+
+jobs:
+  generate-dashboard:
+    name: Test and Generate Dashboards
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+
+      - name: Display Python version
+        run: python --version
+
+      - name: Run automated tests
+        run: python -m unittest discover -v
+
+      - name: Generate and validate dashboards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/generate_dashboard.py
+
+      - name: Publish updated dashboard assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/dashboard-en.svg assets/dashboard-fr.svg
+
+          if git diff --cached --quiet; then
+            echo "Dashboard assets are already up to date."
+          else
+            git commit -m "Update GitHub analytics dashboards"
+            git push
+          fi

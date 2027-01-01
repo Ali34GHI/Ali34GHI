@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="100%" viewBox="0 0 1000 765"
+     role="img" aria-labelledby="title description">
+  <title id="title">ANALYSE GITHUB — Ali34GHI</title>
+  <desc id="description">Vue d&#x27;ensemble du profil public</desc>
+
+  <style>
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   Arial, sans-serif;
+    }
+    .title {
+      fill: #e6edf3;
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .subtitle { fill: #8b949e; font-size: 13px; }
+    .metric-label {
+      fill: #8b949e;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .6px;
+    }
+    .metric-value {
+      fill: #e6edf3;
+      font-size: 30px;
+      font-weight: 700;
+    }
+    .section-title {
+      fill: #e6edf3;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+    .muted { fill: #8b949e; font-size: 14px; }
+    .small { fill: #8b949e; font-size: 11px; }
+    .legend { fill: #e6edf3; font-size: 12px; }
+    .repo-name { fill: #58a6ff; font-size: 14px; font-weight: 700; }
+    .repo-description { fill: #8b949e; font-size: 11px; }
+    .repo-meta { fill: #e6edf3; font-size: 11px; }
+    .repo-link { fill: #58a6ff; font-size: 10px; }
+    a { text-decoration: none; }
+  </style>
+
+  <rect width="1000" height="765" rx="16"
+        fill="#0d1117"/>
+
+  <text x="32" y="43" class="title">ANALYSE GITHUB</text>
+  <text x="32" y="68" class="subtitle">
+    @Ali34GHI · Vue d&#x27;ensemble du profil public
+  </text>
+
+
+    <g>
+      <rect x="32" y="104" width="296" height="104" rx="12"
+            fill="#161b22" stroke="#30363d"/>
+      <text x="52" y="136" class="metric-label">DÉPÔTS PUBLICS</text>
+      <text x="52" y="180" class="metric-value">1</text>
+    </g>
+
+    <g>
+      <rect x="352" y="104" width="296" height="104" rx="12"
+            fill="#161b22" stroke="#30363d"/>
+      <text x="372" y="136" class="metric-label">DÉPÔTS ORIGINAUX</text>
+      <text x="372" y="180" class="metric-value">1</text>
+    </g>
+
+    <g>
+      <rect x="672" y="104" width="296" height="104" rx="12"
+            fill="#161b22" stroke="#30363d"/>
+      <text x="692" y="136" class="metric-label">ABONNÉS</text>
+      <text x="692" y="180" class="metric-value">0</text>
+    </g>
+
+    <g>
+      <rect x="192" y="224" width="296" height="104" rx="12"
+            fill="#161b22" stroke="#30363d"/>
+      <text x="212" y="256" class="metric-label">ÉTOILES</text>
+      <text x="212" y="300" class="metric-value">0</text>
+    </g>
+
+    <g>
+      <rect x="512" y="224" width="296" height="104" rx="12"
+            fill="#161b22" stroke="#30363d"/>
+      <text x="532" y="256" class="metric-label">FORKS</text>
+      <text x="532" y="300" class="metric-value">0</text>
+    </g>
+
+
+  <text x="32" y="370" class="section-title">RÉPARTITION DES LANGAGES</text>
+<text x="32" y="410" class="muted">Aucune donnée de langage disponible</text>
+<text x="32" y="438" class="small">Calculée à partir des octets de code des dépôts publics originaux</text>
+
+  <text x="32" y="480" class="section-title">DÉPÔTS À DÉCOUVRIR</text>
+
+        <g>
+          <rect x="32" y="498" width="456" height="102" rx="10"
+                fill="#161b22" stroke="#30363d"/>
+          <text x="48" y="525" class="repo-name">
+            Ali34GHI
+          </text>
+          <text x="48" y="548" class="repo-description">
+            Professional portfolio of Ali Doumbia | Energy Engineering, Research, Green Hydrogen and Technology
+          </text>
+          <text x="48" y="575" class="repo-meta">
+            ★ 0   ⑂ 0   —
+          </text>
+          <a href="https://github.com/Ali34GHI/Ali34GHI" target="_blank">
+          <text x="472" y="525" text-anchor="end"
+                class="repo-link">VOIR LE DÉPÔT</text>
+          </a>
+        </g>
+
+
+  <line x1="32" y1="716" x2="968" y2="716"
+        stroke="#30363d"/>
+
+  <text x="32" y="740" class="small">
+    Données issues de l&#x27;API publique GitHub
+  </text>
+  <text x="968" y="740" text-anchor="end" class="small">
+    Dernière génération: 2027-01-01 01:25 UTC
+  </text>
+</svg>
